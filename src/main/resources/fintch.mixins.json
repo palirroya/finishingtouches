@@ -1,0 +1,14 @@
+{
+	"required": true,
+	"package": "finishingtouches.fintch.mixin",
+	"compatibilityLevel": "JAVA_17",
+	"mixins": [
+        "MiningLevelRework"
+    ],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

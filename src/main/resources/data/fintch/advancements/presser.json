@@ -1,0 +1,30 @@
+{
+  "display": {
+    "icon": {
+      "item": "create:mechanical_press"
+    },
+    "title": "presser? i hardly know her!",
+    "description": "craft a mechanical press",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "fintch:copper_pickaxe",
+  "criteria": {
+    "trigger": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "items": [],
+        "recipe_id": "create:crafting/kinetics/mechanical_press",
+        "ingredients": []
+      }
+    }
+  },
+  "requirements": [
+    [
+      "trigger"
+    ]
+  ],
+  "sends_telemetry_event": false
+}

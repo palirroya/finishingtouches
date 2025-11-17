@@ -1,0 +1,46 @@
+{
+	"schemaVersion": 1,
+	"id": "fintch",
+	"version": "${version}",
+	"name": "finishingtouches",
+	"description": "made for roya's FOREVERWORLD modpack, finishingtouches is a mod that adds custom advancements, tags, villager trades and loot tables to tie in the other mods.",
+
+	"authors": [
+
+		"roya! (officially 'palirroya')"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/fintch/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"finishingtouches.fintch.Finishingtouches"
+		],
+		"client": [
+			"finishingtouches.fintch.FinishingtouchesClient"
+		],
+		"fabric-datagen": [
+			"finishingtouches.fintch.FinishingtouchesDataGenerator"
+		]
+	},
+	"mixins": [
+		"fintch.mixins.json",
+		{
+			"config": "fintch.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.17.2",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}

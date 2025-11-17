@@ -1,0 +1,32 @@
+{
+  "display": {
+    "icon": {
+      "item": "progression_reborn:rose_upgrade_smithing_template"
+    },
+    "title": "WE'RE GOIN UP UP UP",
+    "description": "obtain or craft an upgrade template for golden tools",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "fintch:nether",
+  "criteria": {
+    "trig10": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "tag": "progression_reborn:rose_upgrade_smithing_template"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "trig10"
+    ]
+  ],
+  "sends_telemetry_event": false
+}

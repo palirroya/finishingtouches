@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "item": "create_ironworks:iron_pickaxe"
+    },
+    "title": "isn't it iron-ic???",
+    "description": "upgrade from copper to iron using a smithing table",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "fintch:copper_upgrade_template",
+  "criteria": {
+    "trigger": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "minecraft:kjs/iron_pickaxe"
+      }
+
+    }
+  },
+  "requirements": [
+    [
+      "trigger"
+    ]
+  ],
+  "sends_telemetry_event": false
+}

@@ -1,0 +1,36 @@
+{
+  "display": {
+    "icon": {
+      "item": "create:crushing_wheel"
+    },
+    "title": "crusher? i hardly know her!",
+    "description": "craft or obtain a CRUSHING WHEEEEEEEEL",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "fintch:rose_quartz",
+  "criteria": {
+    "trig10": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "recipe_id": "progression_reborn:rose_pickaxe_smithing",
+        "ingredients": [],
+        "items": [
+          {
+            "items": [
+              "create:crushing_wheel"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "trig10"
+    ]
+  ],
+  "sends_telemetry_event": false
+}

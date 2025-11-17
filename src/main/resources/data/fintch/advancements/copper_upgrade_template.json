@@ -1,0 +1,32 @@
+{
+  "display": {
+    "icon": {
+      "item": "progression_reborn:iron_upgrade_smithing_template"
+    },
+    "title": "Level Up!",
+    "description": "find or craft an upgrade smithing template for copper (they're duplicatable!)",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "fintch:presser",
+  "criteria": {
+    "trigger": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "tag": "progression_reborn:iron_upgrade_smithing_template"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "trigger"
+    ]
+  ],
+  "sends_telemetry_event": false
+}

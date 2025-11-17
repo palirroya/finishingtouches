@@ -1,0 +1,28 @@
+{
+  "display": {
+    "icon": {
+      "item": "create_ironworks:bronze_pickaxe"
+    },
+    "title": "isn't it bronzic???",
+    "description": "upgrade from copper to bronze using a smithing table",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "fintch:copper_upgrade_template",
+  "criteria": {
+    "trigger": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "minecraft:kjs/create_ironworks_bronze_pickaxe"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "trigger"
+      ]
+    ],
+  "sends_telemetry_event": false
+}

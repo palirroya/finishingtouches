@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "item": "progression_reborn:rose_pickaxe"
+    },
+    "title": "gonna be gonna be golden",
+    "description": "upgrade a gold pickaxe into a rose gold pickaxe",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "fintch:gold_upgrade_template",
+  "criteria": {
+    "trig10": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "progression_reborn:rose_pickaxe_smithing",
+        "ingredients": []
+      }
+    }
+  },
+  "requirements": [
+    [
+      "trig10"
+    ]
+  ],
+  "sends_telemetry_event": false
+}

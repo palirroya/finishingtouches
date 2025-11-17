@@ -1,0 +1,30 @@
+{
+  "display": {
+    "icon": {
+      "item": "create_ironworks:copper_armor_chestplate"
+    },
+    "title": "armor? i hardly know her!",
+    "description": "craft a copper chestplate using pressed copper sheets",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "fintch:presser",
+  "criteria": {
+    "trigger": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "items": [],
+        "recipe_id": "create_ironworks:armor/chestplate/copper",
+        "ingredients": []
+      }
+    }
+  },
+  "requirements": [
+    [
+      "trigger"
+    ]
+  ],
+  "sends_telemetry_event": false
+}

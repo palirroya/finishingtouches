@@ -1,0 +1,4 @@
+{
+  "parent": "item/generated",
+  "textures": { "layer0": "fintch:item/powder_snow_rose_bucket" }
+}

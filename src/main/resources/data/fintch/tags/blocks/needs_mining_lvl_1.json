@@ -1,0 +1,8 @@
+{
+  "values": [
+    "create_ironworks:tin_ore",
+    "create_ironworks:deepslate_tin_ore",
+    "create_ironworks:raw_tin_block",
+    "create_ironworks:tin_block"
+  ]
+}

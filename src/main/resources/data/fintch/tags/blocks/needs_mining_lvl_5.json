@@ -1,0 +1,12 @@
+{
+  "values": [
+    "create_ironworks:rose_quartz_block",
+    "minecraft:diamond_block",
+    "minecraft:diamond_ore",
+    "minecraft:deepslate_diamond_ore",
+    "create:rose_quartz_lamp",
+    "create:rose_quartz_block",
+    "create:rose_quartz_tiles",
+    "create:small_rose_quartz_tiles"
+  ]
+}

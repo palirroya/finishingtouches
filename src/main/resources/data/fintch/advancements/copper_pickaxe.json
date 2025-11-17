@@ -1,0 +1,30 @@
+{
+  "display": {
+    "icon": {
+      "item": "create_ironworks:copper_pickaxe"
+    },
+    "title": "copper? i hardly know her!",
+    "description": "craft a copper pickaxe out of copper ingots",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "fintch:foreverworld",
+  "criteria": {
+    "trigger": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "items": [],
+        "recipe_id": "create_ironworks:tools/pickaxe/copper",
+        "ingredients": []
+      }
+    }
+  },
+  "requirements": [
+    [
+      "trigger"
+    ]
+  ],
+  "sends_telemetry_event": false
+}
