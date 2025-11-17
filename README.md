@@ -1,6 +1,6 @@
 # Finishingtouches
 
-Made by Alex "Roya" Nash.
+Made by Alex "Roya" Nash.  
 **NOTE:** This mod is the framework for a modpack. It is **not** designed to work on its own.
 
 ### Mod functionality/design:
