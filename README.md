@@ -3,7 +3,7 @@
 Made by Alex "Roya" Nash.  
 **NOTE:** This mod is the framework for a modpack. It is **not** designed to work on its own.
 
-### Mod functionality/design:
+## Mod functionality/design:
 
 ###### As of current, *Finishingtouches* accomplishes the following:
 
@@ -21,6 +21,10 @@ Made by Alex "Roya" Nash.
 - Adding **nether portal frame blocks** to standardize nether access times.
 - Adding a **completely reworked villager economy** to make them more interesting and useful, while still being balanced.
 - And more!
+
+## Bugs and Fixes:
+
+**NOTE:** This mod is still in development! There are many things that do not work as intended! Beware!
 
 ###### Known bugs:
 
